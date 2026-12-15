@@ -27,7 +27,7 @@ alias pacsrch="pacman -Ss --color=always | paste -d ' ' - - | fzf --ansi --heigh
 
 # Zoxide
 eval "$(zoxide init bash)"
-
+eval "$(fzf --bash)"
 # Starship prompt
 if [[ "$(tty)" == /dev/tty[0-9]* ]]; then
     PS1='\[\e[38;5;39m\]\w\n\[\e[38;5;189m\]>\[\e[0m\] '

@@ -32,6 +32,7 @@ eval "$(zoxide init zsh)"
 # =========================================================
 # Fuzzy finder
 # =========================================================
+source <(fzf --zsh)
 
 if [[ -f /usr/share/fzf/key-bindings.zsh ]]; then
 	source /usr/share/fzf/key-bindings.zsh
@@ -42,7 +43,7 @@ export FZF_DEFAULT_COMMAND='fd --type f --hidden --strip-cwd-prefix'
 
 # UI
 export FZF_DEFAULT_OPTS='
-  --height=100%
+  --height=75%
   --layout=reverse
   --border=rounded
   --prompt="  "
@@ -52,15 +53,6 @@ export FZF_DEFAULT_OPTS='
 
 export _FZF_PREVIEW_CMD='bat --color=always --style=plain,numbers --line-range=:499 {}'
 export FZF_CTRL_T_OPTS="--preview '$_FZF_PREVIEW_CMD'"
-
-# =========================================================
-# Smart directory navigation & lf
-# =========================================================
-
-if [[ -f ~/.config/lf/icons ]]; then
-	LF_ICONS=$(cat ~/.config/lf/icons | tr '\n' ':')
-	export LF_ICONS
-fi
 
 # =========================================================
 # Completion
@@ -107,7 +99,6 @@ doasedit() {
 # ---------- PATH ----------
 
 export PATH="$HOME/.local/bin:$PATH"
-export PATH="$HOME/.config/emacs/bin:$PATH"
 
 # =========================================================
 # Appearance
@@ -120,6 +111,3 @@ else
 	eval "$(starship init zsh)"
 fi
 
-# ZSH-Vi-Mode cursor overrides
-ZVM_INSERT_MODE_CURSOR=$ZVM_CURSOR_BLINKING_UNDERLINE
-ZVM_NORMAL_MODE_CURSOR=$ZVM_CURSOR_BLINKING_BLOCK
