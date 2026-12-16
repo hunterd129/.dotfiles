@@ -2,10 +2,9 @@ window-width = 212
 window-height = 50
 font-family = "IosevkaTerm NFM"
 font-size = 14.5
-#theme = Catppuccin Mocha
+theme = 0x96f
 resize-overlay = never
 cursor-style = underline
 window-title-font-family = "Iosevka Aile"
 gtk-titlebar-hide-when-maximized = true
 
-theme = noctalia
