@@ -20,6 +20,7 @@ right_format = "$cmd_duration"
 
 [hostname]
 ssh_only = true
+style = 'italic bold 40'
 ssh_symbol = '🌐 '
 trim_at = '.'
 detect_env_vars = []
@@ -29,7 +30,7 @@ format = '[$ssh_symbol$hostname]($style) | '
 truncation_length = 3
 truncation_symbol = '…/'
 disabled = false
-style = "75"
+style = "bold 32"
 read_only = ' '
 read_only_style = 'bold red'
 use_os_path_sep = false
@@ -38,7 +39,7 @@ use_os_path_sep = false
 always_show_remote = false
 format = '| [$symbol$branch(:$remote_branch)]($style) '
 symbol = " "
-style = 'bold purple'
+style = 'bold 135'
 truncation_symbol = '…'
 only_attached = false
 ignore_branches = []
@@ -59,7 +60,7 @@ staged = '+'
 renamed = '»'
 deleted = '✘'
 typechanged = ""
-style = 'bold red'
+style = 'bold 196'
 ignore_submodules = false
 worktree_added = ""
 worktree_deleted = ""
@@ -73,7 +74,7 @@ use_git_executable = false
 min_time = 2_000
 show_milliseconds = false
 format = 'took [$duration]($style) '
-style = 'bold yellow'
+style = 'bold 220'
 disabled = false
 show_notifications = false
 min_time_to_notify = 45_000
@@ -88,7 +89,7 @@ symbol = ' '
 detect_extensions = ['rs']
 detect_files = ['Cargo.toml']
 detect_folders = []
-style = 'bold red'
+style = 'bold 196'
 disabled = false
 
 [c]
@@ -99,7 +100,7 @@ detect_extensions = ['c', 'h']
 detect_files = []
 detect_folders = []
 commands = [['clang', '--version'], ['gcc', '--version'], ['cc', '--version']]
-style = 'bold 149'
+style = 'bold 33'
 disabled = false
 
 [cpp]
@@ -133,7 +134,7 @@ commands = [
         '--version',
     ],
 ]
-style = 'bold 149'
+style = 'bold 33'
 disabled = false
 
 [golang]
@@ -151,7 +152,7 @@ detect_files = [
     '.go-version',
 ]
 detect_folders = ['Godeps']
-style = 'bold cyan'
+style = 'bold 51'
 not_capable_style = 'bold red'
 disabled = false
 
@@ -169,7 +170,7 @@ disabled = false
 format = '| [$symbol($version )]($style)'
 version_format = 'v${raw}'
 symbol = '↯ '
-style = 'bold yellow'
+style = 'bold 220'
 disabled = false
 detect_extensions = ['zig']
 detect_files = []
@@ -191,4 +192,4 @@ disabled = false
 
 [character]
 success_symbol = "[❯](189)"
-error_symbol = "[❯](bold yellow)"
+error_symbol = "[❯](bold 220)"
