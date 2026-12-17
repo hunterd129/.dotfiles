@@ -70,12 +70,13 @@ zstyle ':completion:*' matcher-list 'm:{a-z}={A-Za-z}'
 # Aliases
 # =========================================================
 
-# Editor(s)
+# Editor
+alias v='nvim'
 alias vim='nvim'
 
 # Eza
-alias ls='eza -lobn --no-permissions --group-directories-first --icons always'
-alias ll='eza -lhAobn --no-permissions --group-directories-first --icons always'
+alias ls='eza --group-directories-first --icons always --git'
+alias ll='eza -lhAobn --no-permissions --group-directories-first --icons always --git'
 alias tree='eza --tree --icons always'
 
 # Reuse ls completions for eza
