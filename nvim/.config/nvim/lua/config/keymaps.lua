@@ -4,3 +4,4 @@
 vim.keymap.set("i", "jk", "<Esc>")
 vim.keymap.set("n", "<leader>pv", ":Ex <CR>")
 vim.keymap.set("n", "<leader>fs", ":w <CR>")
+vim.keymap.set("n", "<leader>vt", ":terminal <CR> i")
