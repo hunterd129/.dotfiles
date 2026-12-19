@@ -16,8 +16,6 @@ $line_break\
 $character\
 """
 
-right_format = "$cmd_duration"
-
 [hostname]
 ssh_only = true
 style = 'italic bold 40'
@@ -69,18 +67,6 @@ index_modified = ""
 index_typechanged = ""
 disabled = false
 use_git_executable = false
-
-[cmd_duration]
-min_time = 2_000
-show_milliseconds = false
-format = 'took [$duration]($style) '
-style = 'bold 220'
-disabled = false
-show_notifications = false
-min_time_to_notify = 45_000
-
-[fill]
-symbol = ' '
 
 [rust]
 format = '| [$symbol($version )]($style)'
@@ -191,5 +177,5 @@ heuristic = false
 disabled = false
 
 [character]
-success_symbol = "[❯](189)"
-error_symbol = "[❯](bold 220)"
+success_symbol = "[\\$](189)"
+error_symbol = "[\\$](220)"
