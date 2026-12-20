@@ -85,6 +85,9 @@ HISTFILESIZE=100000
 shopt -s histappend
 HISTCONTROL=ignoreboth
 
+# EDITOR
+export EDITOR=nvim
+export VISUAL=nvim
 #================================
 # Context aware prompt
 #================================
