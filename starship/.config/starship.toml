@@ -177,5 +177,5 @@ heuristic = false
 disabled = false
 
 [character]
-success_symbol = "[\\$](189)"
-error_symbol = "[\\$](220)"
+success_symbol = "[>](189)"
+error_symbol = "[>](196)"
