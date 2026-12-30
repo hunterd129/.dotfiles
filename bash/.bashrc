@@ -6,7 +6,9 @@
 # ===============================
 
 alias vim='nvim'
-alias v='nvim'
+alias vi='nvim'
+
+set -o vi
 
 # Eza
 alias ls='eza --group-directories-first --git --icons always'
@@ -14,11 +16,11 @@ alias ll='eza -lhAobn --no-permissions --group-directories-first --icons always 
 alias tree='eza --tree --icons always'
 
 # Other
-alias grep='rg --color=auto'
+#alias grep='rg --color=auto'
 alias diff='diff --color=auto'
 alias cat='bat'
 alias find='fd'
-alias cd='z'
+#alias cd='z'
 alias rm='rm -Iv'
 alias cp='cp -v'
 alias pacsrch="
@@ -34,7 +36,7 @@ doasedit() {
 }
 
 # Zoxide
-eval "$(zoxide init bash)"
+eval "$(zoxide init --cmd cd bash)"
 
 shopt -s autocd
 # ===============================
